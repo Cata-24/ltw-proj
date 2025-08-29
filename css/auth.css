@@ -1,0 +1,157 @@
+@font-face {
+    font-family: title;
+    src: url(../fonts/title.ttf);
+}
+
+@font-face {
+    font-family: categories;
+    src: url(../fonts/categories.ttf);
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url(../docs/fundo.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-div {
+    padding: 4vh 2vw;
+    width: 24vw;
+    height: 300px;
+    background-color: white;
+    border: 2px solid;
+    font-family: title;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    box-shadow: 3px 3px 10px rgb(41, 40, 40);
+}
+
+#register-page {
+    height: 390px;
+    width: 390px;
+}
+
+
+h3 {
+    font-family: title;
+    font-size: 35px;
+    text-align: center;
+    margin-top:0;
+    color: #a7322c;
+}
+
+label {
+    margin: 1vw 0px 1vw;
+    color: #a7322c;
+}
+
+#name {
+    display:inline;
+    margin: 1vw 0 1vw 0;
+}
+
+#lname {
+    display: inline;
+}
+
+#email {
+    display: block;
+    margin: 10px 0px 10px;
+}
+
+#pass {
+    display:block;
+    margin: 10px 0px 10px;
+}
+
+#phone {
+    display:block;
+    margin: 10px 0px 10px;
+}
+input {
+    display: block;
+    border: 0.4px solid black;
+    height: 20px;
+    width: 170px;
+    border-radius: 5px;
+}
+
+a {
+    color: grey;
+}
+
+a:hover {
+    color:brown;
+}
+
+button {
+    background-color: #a7322c;
+    color: white;
+    height: 35px;
+    font-size: clamp(15px, 1vw, 25px);
+    width: 100px;
+    border-radius: 5px;
+    align-items: center;
+}
+button:hover {
+    transform: scale(105%);
+    cursor: pointer;
+    background-color:#672521;
+}
+#button-wrap {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+#name-wrap {
+    display: inline-block;
+    margin-right: 30px;
+}
+
+#lname-wrap {
+    display: inline-block;
+}
+@media (max-width: 1231px) {
+    .main-div {
+        width: 300px;
+    }
+}
+.message {
+    position: fixed;
+    text-align: center;
+    padding: 15px;
+    top: 90px;
+    width: 100%;
+    font-size: 1.2em;
+    display: none;
+    font-family: filters;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1);
+    transition: opacity 1s ease-out;
+    z-index: 1000;
+}
+  
+.message.success {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+  
+.message.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}

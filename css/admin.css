@@ -1,0 +1,129 @@
+#sub-header {
+  font-size: 1.5em;
+  margin-top: 120px;
+  padding: 40px;
+  font-family: title;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+#sub-header * {
+  color: #a7322c;
+  text-decoration: none;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+#sub-header *:hover,
+#sub-header *[selected] {
+  transform: scale(105%);
+  color: #822520;
+  background-color: #e8e3d5;
+}
+
+#sub-header *:active,
+#sub-header *[selected] {
+  color: #f1ede1;
+  background-color: #a7322c;
+}
+
+#admin-dashboard,
+#admin-promote,
+#admin-category {
+  width: 70%;
+  margin: 40px auto;
+  font-family: filters;
+  border: 40px solid #a7322c;
+  box-shadow: 0px 0px 10px rgb(46, 45, 45);
+}
+
+.admin-box {
+  border-radius: 15px;
+  background-color: transparent;
+  color: #a7322c;
+  padding: 20px;
+  margin-bottom: 30px;
+  box-shadow: 2px 2px 10px #d8cbb7;
+}
+
+.admin-box h3 {
+  margin-top: 0;
+  color: black;
+  font-size: 1.8em;
+  margin-bottom: 30px;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.admin-box p,
+.admin-box li {
+  font-size: 1em;
+  line-height: 1em;
+}
+
+.promote-form,
+.category-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.promote-form input,
+.category-form input,
+.promote-form button,
+.category-form button {
+  padding: 10px;
+  font-family: filters;
+  border-radius: 8px;
+  border: 1px solid #822520;
+}
+
+.promote-form button,
+.category-form button {
+  width: auto;      
+  padding: 15px 35px;   
+  text-align: center; 
+  margin: 10px auto 40px;    
+  font-size: 1.2em; 
+  display: block;        
+  border-radius: 8px;   
+  background-color: #a7322c;
+  color: #f1ede1;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0.5px 0.5px 5px black;
+}
+.promote-form input,
+.category-form input {
+  width: 50%;
+  min-width: 200px;
+  margin: 0 auto;
+  margin: 0px auto 10px auto;
+  display: block;
+}
+
+
+.promote-form button:hover,
+.category-form button:hover {
+  background-color: #552320;
+  transform: scale(103%);
+}
+
+
+
+.admin-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+
+.admin-box ul li {
+  margin-bottom: 18px;  
+  padding: 8px 12px;
+  text-align: center;
+  font-size: 1.2em; 
+  border-bottom: none;
+}

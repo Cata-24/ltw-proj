@@ -1,0 +1,115 @@
+@font-face {
+    font-family: need;
+    src: url(../fonts/PlayfairDisplay-VariableFont_wght.ttf)
+}
+.search-container {
+    display: flex;               
+    justify-content: center;      
+    align-items: center;          
+    padding: 10px;                
+    background-color: #fffdf6;    
+    border-radius: 30px;                                  
+    margin: 10px;      
+    position: absolute;  
+    top: 15%;   
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60%;
+}
+
+.search-input-c {
+    width: 100%;                  
+    padding: 10px 15px 10px 30px;               
+    font-size: 16px;              
+    border: 2px solid #a7322c;    
+    border-radius: 20px; 
+    outline: none;                
+    transition: 0.3s ease;       
+}
+.search-input-c:focus {
+    background-color: #a7322c90;        
+    box-shadow: 0 0 5px #bcbbb7; 
+    color: #fffdf6;
+}
+.search-input-c::placeholder {
+    color:#a7322c;
+}
+.search-input-c:focus::placeholder{
+    color:#fffdf6;
+}
+.search-icon {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a7322c;
+    pointer-events: none;
+    font-size: 18px;
+}
+.results {
+    width: 100%;
+    background-color: #a7322c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    top: 26.5%;
+    left: 0;
+    font-size: 15px;
+    color: #fffdf6;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.filters-box {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    margin-left: 1%;
+    position: absolute;
+    top: 31%;
+}
+.filter {
+    margin: 10px;
+    padding: 10px 15px;
+    font-size: 18px;
+    font-family: fil;
+    color: #a7322c;
+    border-radius: 10px;
+    border: 1px #a7322c solid;
+    cursor:pointer;
+}
+.filter:hover {
+    background-color: #75231f;
+    color:#fffdf6;
+}
+.filter:active {
+    transform: scale(110%)
+}
+.results-box  {
+    border: 1px solid black;
+    padding: 10px;
+    color: black;
+    background-color: #a7322c4a;
+    font-size: 16px;
+    font-family: need;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+.list {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    top: 42%;
+    width: 97.5%;
+    min-width: 50%;
+    max-width: 100%;
+    margin: 1.5%;
+    overflow-y: auto;
+    margin-top: 23%;
+    overflow-x: hidden;
+}
+.results-box:hover {
+    text-decoration: underline;
+    text-decoration-color: #a7322c;
+    color: #a7322c;
+}

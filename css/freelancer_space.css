@@ -1,0 +1,449 @@
+
+#sub-header {
+    font-size: 1.5em;
+    margin-top: 120px;
+    padding: 40px;
+    font-family: title;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+
+    * {
+        color: #a7322c;
+        text-decoration: none;
+        border: 1px solid;
+        border-radius: 10px;
+        
+        padding: 10px;
+    }
+
+    *:hover, *[selected] {
+        transform: scale(105%);
+        color: #822520;
+        background-color: #e8e3d5;
+    }
+    *:active, *[selected] {
+        color:#f1ede1;
+        background-color: #a7322c;
+    }
+}
+
+#add-offer {
+    background-color: #a7322c;
+    color: #f1ede1;
+    margin-left: auto;
+}
+
+#add-offer:hover{
+    background-color: #822520;
+    color: #e8e3d5;
+    transform: scale(105%);
+}
+#offer-link {
+    text-decoration: none;
+}
+
+
+
+.singular-offer {
+    border-radius: 15px;
+    background-color: #a7322c;
+    width: 30%;
+    max-width: 200px;
+    min-width: 150px;
+    height: 200px;
+    border-top: 5px solid #e8e3d5;
+    border-left:5px solid #e8e3d5;
+}
+
+#freelancer-profile {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+#pic-container {
+    display: inline-block;
+    border: 1px solid #a7322c;
+    margin-left: 5%;
+    height: 100%;
+    width: 40%;
+    vertical-align: middle;
+    overflow: hidden;
+    #prof-pic {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+    }
+}
+
+#small-info {
+    font-family: filters;
+    display: inline-block;
+    width: 60%;
+    margin-top: 1px;
+    margin-left: 10%;
+}
+
+#fl-email {
+    margin-top: 1%;
+    color: grey;
+}
+
+
+#fl-specials {
+    margin-top: 10%;
+    color: #822520;
+}
+
+.spec-list {
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start;
+    height: 12vh;
+    margin-left: 2vw;
+    width: 20vw;
+}
+
+#fl-temp {
+    margin-bottom: 10px;
+}
+
+.edit-skills {
+    height: 22vh;
+    width: 25vw;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: flex-start; 
+}
+
+.real-mode {
+    position: relative; 
+    z-index: 1;
+}
+
+.edit-mode {
+    position: relative;
+    z-index: 10;
+}
+
+.fl-bio {
+    margin: 5%;
+    padding: 2%;
+    border: 1px solid #a7322c;
+
+    #about-me {
+        color:#822520;
+        font-size: 2em;
+        font-weight: 200;
+        font-family: title;
+    }
+
+    #full-bio {
+        color: #4e1612;
+        font-family: 'Courier New', Courier, monospace;
+    }
+}
+
+#edit-fl-profile {
+    position: absolute;
+    border-radius: 100%;
+    padding: 1%; 
+    top: 2%;
+    right: 55%;
+    border: 1px black solid;
+    color: rgb(255, 255, 240);
+    background-color: #a7322c;
+    cursor: pointer;
+}
+.fl-requests {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+.single-request {
+    text-decoration: none;
+    height: auto;
+    padding: 10px 0 0px 0;
+    width: 100%;
+    display: flex;
+    margin-bottom: 2%;
+    justify-content: flex-start;
+    align-items: center;
+    border: 1px solid #a7322c;
+    color: #a7322c;
+}
+
+.small-container {
+    margin-left: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-right: 10px;
+}
+
+#image-request {
+    display: none;
+}
+#request-pic {
+    width: 100%;
+    object-fit: contain;
+    position: absolute;
+}
+
+#service-request {
+    font-family: title;
+    font-size: 1.7em;
+}
+
+#user-request {
+    font-family: filters;
+    font-size: 1.4em;
+    margin-right: 0;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.req-sub-title {
+    font-family: filters;
+    color:#822520;
+    margin: 3% 0%;
+
+}
+
+.offers-box {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: auto;
+    flex-wrap: wrap;
+    flex-direction:row;
+    margin-left: 20px;
+}
+.offer {
+    box-shadow: 1px 1px 3px #5d5d5d;
+    border-radius: 5px;
+    width: 300px;
+    height: 250px;
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    position: relative;
+    background-color: #a7322c;
+}
+.img-offer {
+    width: 270px;
+    height: 130px;
+    border: 2px #f1ede1 solid;
+    position: absolute;
+    margin: 15px;
+    top: 0;
+}
+.name-offer {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    position:absolute;
+    top: 195px;
+    left: 15px;
+    color: #f1ede1;
+    font-weight:bold;
+    width: 200px;
+}
+.price-offer {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    position:absolute;
+    bottom: 10px;
+    right: 15px;
+    color: #f1ede1;
+}
+.category-offer {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    top: 155px;
+    left: 65px;
+    position: absolute;
+    color: #f1ede1;
+}
+.section-1 {
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    gap: 25vw;
+}
+.section-1 form {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    height: 100%;
+}
+.button-1[type="submit"] {
+    background-color: #a7322c;
+    cursor: pointer;
+    color: white;
+    padding: 2vh 5vw;
+    width: fit-content;
+    margin-bottom: 3vh;
+    border: none;
+    margin-left: -4vw;
+    border-radius: 60px;
+    font-size: clamp(10px, 3vw, 17px);
+}
+.button-1[type="submit"]:hover {
+    background-color: #461411;
+    transform: scale(102%);
+}
+.section-1 label {
+    color: #444;
+    font-weight: 600;
+    font-size: clamp(12px, 3.5vw, 20px);
+    margin: 0vh 0 0vh 0vw;
+    display:block
+}
+.section-1 textarea {
+    min-height: 100px;
+}
+.section-1 input[type="text"],
+.section-1 textarea {
+    margin-left: 0vw;
+    margin-bottom: 5vh;
+    margin-top: 1vh;
+    padding: 1vw;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 60vw;
+    font-size: clamp(6px, 2vw, 15px);
+    resize: vertical;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+input[type="radio"] {
+    margin-left: 0vw;
+}
+.check {
+    margin-top: 3vh;
+}
+.center {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.f {
+    margin-bottom: 8vh;
+}
+
+.skill-list {
+    padding-right: 25%;
+    font-size: clamp(8px,2vw,16px);
+}
+
+#edit-bio {
+    width: 100%;
+    height: 4em;
+    padding: 5px;
+}
+.wrapper {
+    width: 300px;
+    height: 160px;
+    margin: 15px;
+    margin-top: 0px;
+    position: relative;
+}
+.mySlides {
+    display: none;
+}
+i#prev , i#next {
+    color: white;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    user-select: none;
+    transition: 0.6s ease;
+    cursor: pointer;
+    border: 1px solid #a7322cda;
+    border-radius: 50%;
+    padding: 1.5px;
+    background-color: #a7322cda;
+
+}
+i#prev {
+    left: 20px;
+}
+i#next {
+    right: 20px;
+}
+.fade {
+    animation-name: fade;
+    animation-duration: 1s;
+}
+  
+@keyframes fade {
+    from {opacity: .6}
+    to {opacity: 1}
+}
+.img-service {
+    width: 270px;
+    height: 130px;
+    border: 2px #f1ede1 solid;
+    position: absolute;
+    margin: 15px;
+    top: 0;
+}
+.img-service-1 {
+    width: 100%;
+    height: 130px;
+    border: 2px #a7322c solid;
+    position: absolute;
+    margin: 15px;
+    top: 0;
+}
+i#next-1 {
+    right: -10px;
+    color: white;
+    position: absolute;
+    top: 54%;
+    transform: translateY(-50%);
+    user-select: none;
+    transition: 0.6s ease;
+    cursor: pointer;
+    border: 1px solid #a7322cda;
+    border-radius: 50%;
+    padding: 1.5px;
+    background-color: #a7322cda;
+}
+i#prev-1 {
+    top: 54%;
+    color: white;
+    position: absolute;
+    left: 20px;
+    transform: translateY(-50%);
+    user-select: none;
+    transition: 0.6s ease;
+    cursor: pointer;
+    border: 1px solid #a7322cda;
+    border-radius: 50%;
+    padding: 1.5px;
+    background-color: #a7322cda;
+}
+.form-1 {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.clean-link {
+    all: unset;
+    cursor: pointer;
+    color: inherit;
+}

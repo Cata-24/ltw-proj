@@ -1,0 +1,60 @@
+.newfreelancer-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: none;
+}
+.newfreelancer-form {
+  margin-top: 50px;
+  padding: 30px;
+}
+.newfreelancer-form h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 50px;
+  font-size: clamp(20px, 5vw, 35px);
+  color: #a7322c;
+}
+.newfreelancer-form button[type="submit"] {
+  background-color: #a7322c;
+  cursor: pointer;
+  margin-top: auto;
+  color: white;
+  padding: 14px 0;
+  margin: auto 27vw auto 27vw;
+  border: none;
+  border-radius: 60px;
+  font-size: 14px;
+}
+.newfreelancer-form button[type="submit"]:hover {
+  background-color: #461411;
+  transform: scale(102%);
+}
+.newfreelancer-form label{
+  color: #444;
+  font-weight: 600;
+}
+.newfreelancer-form textarea {
+  min-height: 100px;
+}
+.newfreelancer-form input[type="text"],
+.newfreelancer-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 15px;
+  resize: vertical;
+}
+.newfreelancer-form input[type="checkbox"] {
+  margin-right: 1vw;
+}
+.list {
+  height: 0vh;
+  width: 100%;
+}
+
+
+
+
+

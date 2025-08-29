@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: title;
+    src: url(../fonts/title.ttf);
+}
+@font-face {
+    font-family: wiki;
+    src: url(../fonts/Poppins-SemiBoldItalic.ttf);
+    font-weight: bold;
+}
+@font-face {
+    font-family: filters;
+    src: url(../fonts/filters.ttf);
+    font-weight: bold;
+}
+@font-face {
+    font-family: need;
+    src: url(../fonts/PlayfairDisplay-VariableFont_wght.ttf)
+}
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+    30% {
+        transform: translateX(-0%);
+    }
+    50% {
+        transform: translateX(-100%);
+    }
+    75% {
+        transform: translateX(-100%);
+    }
+    95% {
+        transform: translateX(-200%)
+    }
+    100% {
+        transform: translateX(-200%); 
+    }
+}
+.our {
+    font-family: wiki;
+    font-size: 11vw;
+    text-align: center;
+    color: #a7322c;
+    margin-bottom: -15vh;
+}
+.services {
+    font-family: need;
+    font-size: 18vw;
+    text-align: center;
+    color: #a7322c;
+    margin-top: 0px;
+}
+.parallax-section {
+    position: relative;
+    height: 45.5vw;
+    overflow: hidden;
+    margin: 20vh auto 0 auto;
+    width: 100%;
+}
+.parallax-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 2vh 1vw;
+}
+.card-container {
+    display:flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content:center;
+    align-items: flex-start;
+    padding: 60px 0px;
+}
+.card {
+    width: 300px;
+    height: 80px;
+    background: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0px 0.5px 1px #a7322c;
+    border: 1px solid #a7322c;
+    margin: 20px 10px;
+    border-radius: 10px;
+}
+.card:hover {
+    transform-origin: center;
+    transform: scale(105%);
+    align-self: flex-start;
+    z-index: 1000;
+    text-shadow: 0px 0px 10px #b4514c;
+}
+h3 {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    text-align: center;
+    position: center;
+    color:#a7322c;
+    margin: auto 10%;
+}
+.slider {
+    width: 100%;
+    overflow: hidden;
+    border-top: 20px #a7322c solid;
+    border-bottom: 20px #a7322c solid;
+
+}
+.wrapper {
+    width: 100%;
+    display: flex;
+    animation: slide 15s linear infinite;
+}
+.img-slide {
+    width: 100%;
+    height: 32.625vh;
+    object-fit: contain;
+}
+a {
+    text-decoration: none;
+}
+@media (max-width: 1231px) {
+    .our {
+        margin-bottom: -5vh;
+    }
+}
+
