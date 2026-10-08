@@ -144,10 +144,14 @@ Ensure the following tools are installed on your environment:
    ./setup.sh
    ```
 
-   *Manual Setup (Windows PowerShell / alternative setup)*:
-   If running without Bash, execute the following commands from the project root:
-   ```bash
-   sqlite3 database/mydb.db < database/database.sql
+   *Manual Setup (Windows PowerShell / CMD / Command Prompt)*:
+   If running on Windows PowerShell or CMD without Bash:
+   ```powershell
+   # In PowerShell:
+   Get-Content database/database.sql | sqlite3 database/mydb.db
+
+   # Or in CMD:
+   cmd /c "cd database && sqlite3 mydb.db < database.sql"
    ```
 
 3. **Start the PHP Built-in Web Server**:
